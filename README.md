@@ -17,8 +17,7 @@
 
 I don’t port my software to macOS because I’m not a fan of its closed ecosystem and strict code-signing rules.
 
-![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs?username=Mealman1551&layout=compact&bg_color=24273a&title_color=f5bde6&text_color=cad3f5&icon_color=8aadf4&hide_border=true)
-
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mealman1551&theme=tokyonight)
 ### Other Things I Do
 - 🎵 I produce music on [Spotify](https://open.spotify.com/artist/3vrUbpZOSkl0KFk7VaSkXW?si=eACMQk-TQNugTb7-fx2XBg)
 - 📀 I used to run a record label [here](https://www.youtube.com/@Scalt-Records)
